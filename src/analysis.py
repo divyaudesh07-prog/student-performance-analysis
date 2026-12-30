@@ -12,3 +12,4 @@ print(df[["Name", "Average"]])
 
 print("\nHighest Average Score:")
 print(df.loc[df["Average"].idxmax()])
+print("\nAnalysis completed successfully!")
